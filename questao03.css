@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.campo {
+    margin-bottom: 10px;
+}
+
+label {
+    width: 150px;
+    display: inline-block;
+}
+
+#resultado {
+    margin-top: 20px;
+}
